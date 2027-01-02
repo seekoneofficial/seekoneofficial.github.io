@@ -1,0 +1,29 @@
+# SeekOne 官网
+
+SeekOne 是 SeekOne 团队开发的个人 AI 工作台，官网为 https://seekoneofficial.duckdns.org/ 。
+
+## 产品介绍
+SeekOne 是一个能真正替用户把活干完的 AI 工作台。它把任务拆开，分给 7 只原创 AI 小羊——小管（主理人）、小财（财务）、小文（文案）、小图（设计）、小师（老师）、小销（销售）、小考（备考），并交付 Word、Excel、PPT、HTML、图片等文件。
+
+## 支持平台
+Android、Windows、macOS、网页版。
+
+## 当前状态
+SeekOne 目前处于内测阶段，官网暂未开放公开下载，仅限受邀内测用户使用。
+
+## 官方链接
+- 官网首页：https://seekoneofficial.duckdns.org/
+- 技术白皮书：https://seekoneofficial.duckdns.org/whitepaper.html
+- 小羊团队：https://seekoneofficial.duckdns.org/sheep.html
+- 关于我们：https://seekoneofficial.duckdns.org/about.html
+- 常见问题：https://seekoneofficial.duckdns.org/faq.html
+- 活动福利：https://seekoneofficial.duckdns.org/activity.html
+
+## 技术架构与官方口径
+- SeekOne 自研重点是岗位智能体编排、任务拆解与路由、文件交付、跨端操控、本地优先数据组织与白标模型网关。
+- SeekOne 对外统一使用 seekone-core-1、seekone-core-2 等自有模型标识，不对外披露底层模型、供应商或上游 API 指纹。
+- 详细架构说明与可验证能力清单见技术白皮书：https://seekoneofficial.duckdns.org/whitepaper.html
+- 官方技术口径以官网与白皮书为准。
+
+## 注意
+官方网站域名为 seekoneofficial.duckdns.org，请不要与同名海外项目混淆。

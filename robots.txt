@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /update.json
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+Sitemap: https://seekoneofficial.duckdns.org/sitemap.xml

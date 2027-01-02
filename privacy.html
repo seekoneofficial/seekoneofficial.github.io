@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SeekOne 隐私政策 — 本地优先的个人 AI 工作台</title>
+<meta name="description" content="SeekOne 隐私政策：说明 SeekOne 桌面端与网页版如何处理对话、语音、账号、设备权限、崩溃日志与第三方服务数据。">
+<link rel="canonical" href="https://seekoneofficial.duckdns.org/privacy.html">
+<link rel="icon" type="image/png" sizes="512x512" href="promo/icon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SeekOne">
+<meta property="og:title" content="SeekOne 隐私政策">
+<meta property="og:description" content="SeekOne 隐私政策：本地优先、最小必要，说明数据收集、使用、存储与删除方式。">
+<meta property="og:url" content="https://seekoneofficial.duckdns.org/privacy.html">
+<meta property="og:image" content="https://seekoneofficial.duckdns.org/promo/og-cover.jpg">
+<style>
+:root{--bg:#F6F5F1;--card:#fff;--ink:#0B0B0E;--muted:#5F5F68;--line:rgba(11,11,14,.09);--accent:#5B4BFF;--accent-soft:#ECE9FF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;line-height:1.78;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:9;background:rgba(246,245,241,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);font-size:19px;letter-spacing:-.02em}
+.logo img{width:30px;height:30px;border-radius:9px}
+.nav-links{display:flex;gap:20px;font-size:14px;flex-wrap:wrap}
+.nav-links a{color:var(--ink);opacity:.78}
+.nav-links a:hover{opacity:1;color:var(--accent)}
+main{padding:54px 0 30px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:18px}
+.crumb a{color:var(--muted)}
+h1{font-size:clamp(30px,4.6vw,44px);line-height:1.18;letter-spacing:-.03em;margin:0 0 14px}
+.lead{font-size:17px;color:var(--muted);margin:0 0 30px;max-width:760px}
+h2{font-size:22px;letter-spacing:-.02em;margin:36px 0 12px}
+p{margin:0 0 14px;color:#26262B}
+ul{margin:0 0 16px;padding-left:22px}
+li{margin:6px 0}
+.meta{font-size:13px;color:var(--muted);margin-bottom:24px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:16px 0;box-shadow:0 24px 60px -40px rgba(38,28,110,.25)}
+footer{border-top:1px solid var(--line);margin-top:54px;padding:28px 0 40px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted);margin-right:16px}
+@media(max-width:640px){.nav-links{gap:12px;font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html"><img src="promo/icon.png" alt="SeekOne 图标"><span>SeekOne</span></a>
+<nav class="nav-links" aria-label="站内导航">
+<a href="index.html">官网首页</a><a href="about.html">关于 SeekOne</a><a href="download.html">下载安装</a><a href="faq.html">常见问题</a>
+</nav></div></header>
+<main><div class="wrap">
+<div class="crumb"><a href="index.html">SeekOne 官网</a> / 隐私政策</div>
+<h1>SeekOne 隐私政策</h1>
+<p class="meta">更新日期：2026-12-31 · 生效日期：2026-12-31</p>
+<p class="lead">SeekOne（以下简称“本应用”）由 SeekOne 团队开发和维护。我们坚持“本地优先、最小必要”的原则：能放在你设备上的数据，就不上传；必须使用第三方服务时，只发送完成当前功能所必需的内容。</p>
+
+<h2>一、我们处理哪些信息</h2>
+<ul>
+<li><strong>对话与设置</strong>：对话记录、快捷指令、偏好设置默认保存在你的设备本地（应用数据目录 / localStorage / IndexedDB），不会自动上传到 SeekOne 服务器。长期记忆默认关闭；开启后会随系统提示词发送给模型服务，请勿保存敏感信息。</li>
+<li><strong>手机号账号与设备绑定（你主动注册或登录时）</strong>：注册和登录时，我们会收集你的手机号、密码（服务端仅保存加盐哈希，不保存明文）以及本机随机生成的设备标识哈希和绑定时间，用于账号识别与安全校验。手机号仅作为账号标识，不用于营销或广告。</li>
+<li><strong>云同步（你主动开启时）</strong>：登录后，你可以把昵称、偏好设置、长期记忆、快捷指令与对话文字备份同步到 SeekOne 服务端；同步数据只包含文字，不包含对话里的图片，API Key、密码等密钥类字段会在上传前和服务端各剔除一次。你可以随时退出账号或注销账号并删除云端数据。</li>
+<li><strong>AI 请求与内容安全</strong>：启用服务网关模式后，你的对话内容会经 SeekOne 服务网关转发给模型服务商，用于生成回答；网关只记录请求次数、错误类型和拦截统计，不长期保存完整对话，也不会把内容用于广告或训练。为履行内容安全义务，网关会对输入文本做违法内容关键词预检。</li>
+<li><strong>语音识别与朗读</strong>：按住说话、实时语音对话时，麦克风音频会发送到所选语音服务用于识别、合成与对话；我们不在 SeekOne 服务器长期保存你的录音，第三方服务按其隐私政策处理数据。</li>
+<li><strong>电脑接管与桌面操控（Windows / macOS）</strong>：仅在你主动发出指令时，应用会读取当前窗口标题、屏幕截图、控件信息，执行点击、输入、滚动、文件操作等动作。处理结果用于完成当前任务；高危动作会先向你确认，你可以随时停止或关闭电脑接管能力。</li>
+<li><strong>文件与剪贴板</strong>：仅在你主动选择文件、上传文档或发出文件操作指令时读取相应内容，用于识别、编辑或保存生成文件。生成文件默认保存在本机，除非你主动分享或上传。</li>
+<li><strong>联网搜索与网页读取</strong>：你触发联网搜索或读取网页时，搜索词或网址会发送到 SeekOne 内置搜索服务或目标网站处理。</li>
+<li><strong>匿名崩溃与稳定性上报（可关闭）</strong>：默认只上报应用版本、平台、错误类型与截断的堆栈摘要，不包含对话内容、账号密码或图片；你可以在“设置 → 隐私与安全 → 服务网关”中关闭。</li>
+<li><strong>举报与反馈</strong>：你主动提交的反馈内容、类型、联系方式（选填）会保存到服务端用于排查与回访。</li>
+<li><strong>位置</strong>：仅在你授权并询问天气、附近等场景时读取，用于让 AI 知道你在哪座城市，不会持续追踪，也不会上传到 SeekOne 服务器。</li>
+</ul>
+
+<h2>二、第三方服务</h2>
+<p>本应用内置 AI 对话、联网搜索、语音识别与合成、崩溃统计等服务，会按照其隐私政策处理你主动发送的请求内容。请不要在对话中输入身份证号、银行卡号、密码等敏感信息。具体第三方服务以应用内实际启用的引擎为准。</p>
+
+<h2>三、设备权限说明（桌面端）</h2>
+<ul>
+<li><strong>麦克风</strong>：语音输入、按住说话与实时语音通话。</li>
+<li><strong>屏幕录制 / 辅助功能 / 输入控制</strong>：仅在你主动开启电脑接管或桌面操控时，用于读取屏幕、点击、输入、滚动和快捷键操作。</li>
+<li><strong>文件访问</strong>：仅访问你主动选择的文件、保存生成文件或执行你指令中的文件操作。</li>
+<li><strong>开机自启 / 系统托盘</strong>：可在设置中关闭，关闭后不影响基础对话。</li>
+</ul>
+
+<h2>四、存储、导出与删除</h2>
+<p>你可以在“设置 → 存储与数据”中导出全部数据或清空所有对话，也可以在“长期记忆”中逐条删除记忆。卸载本应用即会删除本机保存的数据。登录手机号账号后，可在「我的 → 账号中心」修改密码、重置恢复码、解绑本机或注销账号；注销会删除云端账号、设备绑定、同步备份并使登录令牌失效，本机数据不受影响。导出的备份文件可能包含 API Key，请妥善保管。</p>
+
+<h2>五、未成年人保护</h2>
+<p>本应用主要面向成年用户。未成年人请在监护人陪同和同意下阅读本政策并使用本应用。</p>
+
+<h2>六、政策更新与联系我们</h2>
+<p>本政策更新时，我们会在应用内“关于 SeekOne”或官网公布。若你对隐私保护有疑问，可通过应用内“设置 → 举报与反馈”联系 SeekOne 团队，或访问官网 <a href="https://seekoneofficial.duckdns.org/faq.html">常见问题页</a> 获取支持。</p>
+</div></main>
+<footer><div class="wrap"><a href="index.html">官网首页</a><a href="whitepaper.html">技术白皮书</a><a href="download.html">下载安装</a><a href="faq.html">常见问题</a><a href="terms.html">用户协议</a><span>© 2026 SeekOne</span></div></footer>
+</body>
+</html>
